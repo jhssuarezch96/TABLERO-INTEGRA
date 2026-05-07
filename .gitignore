@@ -1,0 +1,22 @@
+# Credenciales — NUNCA subir al repositorio
+.env
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+venv/
+.venv/
+
+# Datos y salidas
+data/input/
+data/output/
+data/data_prev/
+data/memoria/
+logs/
+
+# IDE
+.idea/
+.vscode/
+*.egg-info/

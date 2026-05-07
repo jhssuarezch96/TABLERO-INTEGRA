@@ -1,0 +1,24 @@
+python reprocesar_errores.py --paso 2        # solo errores del Paso 2
+python reprocesar_errores.py --paso 3        # solo errores del Paso 3  
+python reprocesar_errores.py --paso 2 3 
+python reprocesar_errores.py --paso 5     
+
+python main.py --paso 1		# solo Paso 1
+python main.py --paso 2		# solo Paso 2
+python main.py --paso 3		# solo Paso 3
+python main_ensa.py --paso 5 #solo paso 5
+
+python main.py 		#Ejecutar comando completo PASOS 1 2 Y 3
+python main_ensa.py       #EJECUTAR EL PASO 4 y 5
+
+python auditoria.py              # audita Paso 4 + Paso 5
+python auditoria.py --paso 4     # solo Paso 4
+python auditoria.py --paso 5     # solo Paso 5
+python auditoria.py --paso 5 --producto 730238  # un producto específico
+
+
+#eliminar de memoria 
+python memoria.py --eliminar-rango 7302701101/950 CAJA-MA-17/12677 --paso paso3                
+python memoria.py --eliminar-rango 7302701101 E-SP425 --paso paso2                              
+
+python lanzador.py
